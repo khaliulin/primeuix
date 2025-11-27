@@ -1,0 +1,113 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateMultiple } from './Autocomplete.template';
+
+<Meta title="Prime UIX/Form/Autocomplete" />
+
+# Autocomplete
+
+[PrimeVue Autocomplete](https://primevue.org/autocomplete)
+
+Autocomplete — это компонент ввода с автодополнением, который предоставляет предложения по мере ввода текста.
+
+## Basic
+
+Базовый вариант автодополнения с различными состояниями и размерами.
+
+```html
+<AutoComplete 
+  v-model="value" 
+  :suggestions="filteredItems" 
+  @complete="search" 
+/>
+```
+
+<Story
+  name="Basic"
+  args={{
+    placeholder: 'Search...',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Disabled State
+
+Отключенное состояние компонента.
+
+```html
+<AutoComplete 
+  v-model="value" 
+  :suggestions="filteredItems" 
+  @complete="search"
+  disabled
+/>
+```
+
+<Story
+  name="Disabled"
+  args={{
+    placeholder: 'Search...',
+    disabled: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Invalid State
+
+Состояние ошибки валидации.
+
+```html
+<AutoComplete 
+  v-model="value" 
+  :suggestions="filteredItems" 
+  @complete="search"
+  :invalid="true"
+/>
+```
+
+<Story
+  name="Invalid"
+  args={{
+    placeholder: 'Search...',
+    invalid: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Multiple Selection
+
+Множественный выбор значений.
+
+```html
+<AutoComplete 
+  v-model="value" 
+  :suggestions="filteredItems" 
+  @complete="search"
+  multiple
+/>
+```
+
+<Story
+  name="Multiple"
+  args={{
+    placeholder: 'Select multiple...',
+  }}
+>
+  {TemplateMultiple.bind({})}
+</Story>
+
+## Sizes
+
+Различные размеры компонента: small, default, large.
+
+<Story
+  name="Sizes"
+  args={{
+    placeholder: 'Search...',
+  }}
+>
+  {Template.bind({})}
+</Story>
+

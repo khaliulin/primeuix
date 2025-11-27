@@ -1,0 +1,100 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateSelectable, TemplatePaginator } from './DataTable.template';
+
+<Meta title="Prime UIX/Data/DataTable" />
+
+# DataTable
+
+[PrimeVue DataTable](https://primevue.org/datatable)
+
+DataTable — мощный компонент для отображения и работы с табличными данными.
+
+## Basic
+
+Базовая таблица с несколькими колонками.
+
+```html
+<DataTable :value="products">
+  <Column field="code" header="Code"></Column>
+  <Column field="name" header="Name"></Column>
+  <Column field="category" header="Category"></Column>
+  <Column field="quantity" header="Quantity"></Column>
+  <Column field="price" header="Price"></Column>
+</DataTable>
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Selectable
+
+Таблица с возможностью выбора строк.
+
+```html
+<DataTable 
+  :value="products" 
+  v-model:selection="selectedProducts" 
+  selectionMode="multiple" 
+  dataKey="id"
+>
+  <Column selectionMode="multiple"></Column>
+  <Column field="code" header="Code"></Column>
+  <Column field="name" header="Name"></Column>
+</DataTable>
+```
+
+<Story
+  name="Selectable"
+  args={{}}
+>
+  {TemplateSelectable.bind({})}
+</Story>
+
+## With Paginator
+
+Таблица с пагинацией.
+
+```html
+<DataTable :value="products" paginator :rows="5">
+  <Column field="code" header="Code"></Column>
+  <Column field="name" header="Name"></Column>
+</DataTable>
+```
+
+<Story
+  name="Paginator"
+  args={{}}
+>
+  {TemplatePaginator.bind({})}
+</Story>
+
+## Striped
+
+Таблица с чередующимися цветами строк.
+
+<Story
+  name="Striped"
+  args={{
+    stripedRows: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Hoverable
+
+Таблица с подсветкой строк при наведении.
+
+<Story
+  name="Hoverable"
+  args={{
+    showGridlines: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+

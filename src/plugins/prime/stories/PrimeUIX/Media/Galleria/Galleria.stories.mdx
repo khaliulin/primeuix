@@ -1,0 +1,100 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateIndicators } from './Galleria.template';
+
+<Meta title="Prime UIX/Media/Galleria" />
+
+# Galleria
+
+[PrimeVue Galleria](https://primevue.org/galleria)
+
+Galleria — компонент галереи для отображения изображений с навигацией и превью.
+
+## Basic
+
+Базовая галерея с миниатюрами.
+
+```html
+<Galleria 
+  :value="images" 
+  :numVisible="5"
+  :responsiveOptions="responsiveOptions"
+>
+  <template #item="{ item }">
+    <img :src="item.itemImageSrc" :alt="item.alt" />
+  </template>
+  <template #thumbnail="{ item }">
+    <img :src="item.thumbnailImageSrc" :alt="item.alt" />
+  </template>
+</Galleria>
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## With Thumbnails
+
+Галерея с миниатюрами внизу.
+
+<Story
+  name="With Thumbnails"
+  args={{
+    showThumbnails: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## With Indicators
+
+Галерея с индикаторами вместо миниатюр.
+
+```html
+<Galleria 
+  :value="images" 
+  :showThumbnails="false"
+  :showIndicators="true"
+>
+  <template #item="{ item }">
+    <img :src="item.itemImageSrc" :alt="item.alt" />
+  </template>
+</Galleria>
+```
+
+<Story
+  name="With Indicators"
+  args={{}}
+>
+  {TemplateIndicators.bind({})}
+</Story>
+
+## Autoplay
+
+Галерея с автоматической прокруткой.
+
+<Story
+  name="Autoplay"
+  args={{
+    autoPlay: true,
+    transitionInterval: 3000,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Circular
+
+Галерея с циклической навигацией.
+
+<Story
+  name="Circular"
+  args={{
+    circular: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+

@@ -1,0 +1,101 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateSizes } from './MultiSelect.template';
+
+<Meta title="Prime UIX/Form/MultiSelect" />
+
+# MultiSelect
+
+[PrimeVue MultiSelect](https://primevue.org/multiselect)
+
+MultiSelect — компонент для выбора нескольких значений из списка опций.
+
+## Basic
+
+Базовый вариант компонента с различными состояниями.
+
+```html
+<MultiSelect 
+  v-model="selectedValues" 
+  :options="options" 
+  optionLabel="label"
+  optionValue="value"
+/>
+```
+
+<Story
+  name="Basic"
+  args={{
+    placeholder: 'Select options',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## States
+
+Различные состояния: default, disabled, invalid, with selection.
+
+<Story
+  name="States"
+  args={{
+    placeholder: 'Select options',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Sizes
+
+Различные размеры компонента: small, default, large.
+
+```html
+<MultiSelect v-model="selectedValues" :options="options" size="small" />
+<MultiSelect v-model="selectedValues" :options="options" />
+<MultiSelect v-model="selectedValues" :options="options" size="large" />
+```
+
+<Story
+  name="Sizes"
+  args={{
+    placeholder: 'Select options',
+  }}
+>
+  {TemplateSizes.bind({})}
+</Story>
+
+## Disabled
+
+Отключенное состояние.
+
+```html
+<MultiSelect v-model="selectedValues" :options="options" disabled />
+```
+
+<Story
+  name="Disabled"
+  args={{
+    placeholder: 'Select options',
+    disabled: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Invalid
+
+Состояние ошибки валидации.
+
+```html
+<MultiSelect v-model="selectedValues" :options="options" :invalid="true" />
+```
+
+<Story
+  name="Invalid"
+  args={{
+    placeholder: 'Select options',
+    invalid: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+

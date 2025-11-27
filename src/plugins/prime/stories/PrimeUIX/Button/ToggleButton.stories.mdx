@@ -1,0 +1,102 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateSizes } from './ToggleButton.template';
+
+<Meta title="Prime UIX/Button/ToggleButton" />
+
+# ToggleButton
+
+[PrimeVue ToggleButton](https://primevue.org/togglebutton)
+
+ToggleButton — кнопка-переключатель для включения/выключения опций.
+
+## Basic
+
+Базовый вариант компонента с различными состояниями.
+
+```html
+<ToggleButton v-model="checked" />
+```
+
+<Story
+  name="Basic"
+  args={{
+    onLabel: 'Yes',
+    offLabel: 'No',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## States
+
+Различные состояния: off, on, disabled off, disabled on.
+
+<Story
+  name="States"
+  args={{
+    onLabel: 'Yes',
+    offLabel: 'No',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Sizes
+
+Различные размеры компонента: small, default, large.
+
+```html
+<ToggleButton v-model="checked" size="small" />
+<ToggleButton v-model="checked" />
+<ToggleButton v-model="checked" size="large" />
+```
+
+<Story
+  name="Sizes"
+  args={{
+    onLabel: 'Yes',
+    offLabel: 'No',
+  }}
+>
+  {TemplateSizes.bind({})}
+</Story>
+
+## With Icon
+
+Кнопка с иконками.
+
+```html
+<ToggleButton v-model="checked" onIcon="ti ti-check" offIcon="ti ti-x" />
+```
+
+<Story
+  name="With Icon"
+  args={{
+    onLabel: 'Yes',
+    offLabel: 'No',
+    onIcon: 'ti ti-check',
+    offIcon: 'ti ti-x',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Disabled
+
+Отключенное состояние.
+
+```html
+<ToggleButton v-model="checked" disabled />
+```
+
+<Story
+  name="Disabled"
+  args={{
+    onLabel: 'Yes',
+    offLabel: 'No',
+    disabled: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+

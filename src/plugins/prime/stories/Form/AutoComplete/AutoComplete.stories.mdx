@@ -1,0 +1,56 @@
+import { Meta, Story } from '@storybook/addon-docs';
+
+import { Template } from './AutoComplete.template';
+
+<Meta title="Prime/Form/AutoComplete" />
+
+# AutoComplete
+
+[PrimeVue AutoComplete](https://primevue.org/autocomplete), [Макет](<https://www.figma.com/design/4TYeki0MDLhfPGJstbIicf/UI-kit-PrimeFace-(DS)?node-id=484-5726&node-type=section&t=1Q8VTt6Y4LnVAfrv-0>)
+
+### Basic
+
+```html dark
+<PrimeAutoComplete
+  v-model="value"
+  :suggestions="filteredItems"
+  @complete="search"
+  placeholder="Введите текст"
+/>
+```
+
+<Story name="Primary">{Template.bind({})}</Story>
+
+### Multiple Selection
+
+```html dark
+<PrimeAutoComplete
+  v-model="value"
+  :suggestions="filteredItems"
+  @complete="search"
+  placeholder="Выберите несколько значений"
+  multiple
+/>
+```
+
+<Story name="Multiple" args={{ multiple: true }}>
+  {Template.bind({})}
+</Story>
+
+### With Dropdown
+
+```html dark
+<PrimeAutoComplete
+  v-model="value"
+  :suggestions="filteredItems"
+  @complete="search"
+  placeholder="Выберите значение"
+  dropdown
+/>
+```
+
+<Story name="Dropdown" args={{ dropdown: true }}>
+  {Template.bind({})}
+</Story>
+
+

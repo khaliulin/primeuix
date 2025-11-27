@@ -1,0 +1,126 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateSeverity, TemplateLoading } from './Button.template';
+
+<Meta title="Prime UIX/Button" />
+
+# Button
+
+[PrimeVue Button](https://primevue.org/button)
+
+Button — компонент кнопки с различными вариантами отображения и состояниями.
+
+## Basic
+
+Базовый вариант кнопки с иконкой и текстом.
+
+```html
+<Button label="Button" icon="ti ti-check" />
+```
+
+<Story
+  name="Basic"
+  args={{
+    label: 'Button',
+    icon: 'ti ti-check',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Icon Only
+
+Кнопка только с иконкой.
+
+```html
+<Button icon="ti ti-check" />
+```
+
+<Story
+  name="Icon Only"
+  args={{
+    icon: 'ti ti-check',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Label Only
+
+Кнопка только с текстом.
+
+```html
+<Button label="Button" />
+```
+
+<Story
+  name="Label Only"
+  args={{
+    label: 'Button',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Variants
+
+Различные варианты: default, rounded, outlined, text, disabled.
+
+<Story
+  name="Variants"
+  args={{
+    label: 'Button',
+    icon: 'ti ti-check',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Severity
+
+Различные цветовые схемы: primary, secondary, success, info, warn, danger.
+
+```html
+<Button label="Button" severity="success" />
+<Button label="Button" severity="danger" />
+```
+
+<Story
+  name="Severity"
+  args={{
+    label: 'Button',
+  }}
+>
+  {TemplateSeverity.bind({})}
+</Story>
+
+## Loading State
+
+Кнопка в состоянии загрузки.
+
+```html
+<Button label="Button" loading />
+```
+
+<Story
+  name="Loading"
+  args={{
+    label: 'Button',
+  }}
+>
+  {TemplateLoading.bind({})}
+</Story>
+
+## Sizes
+
+Различные размеры: small, default, large.
+
+<Story
+  name="Sizes"
+  args={{
+    label: 'Button',
+    icon: 'ti ti-check',
+  }}
+>
+  {Template.bind({})}
+</Story>
+

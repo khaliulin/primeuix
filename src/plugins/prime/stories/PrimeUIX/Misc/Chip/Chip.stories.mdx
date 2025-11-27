@@ -1,0 +1,84 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateImage } from './Chip.template';
+
+<Meta title="Prime UIX/Misc/Chip" />
+
+# Chip
+
+[PrimeVue Chip](https://primevue.org/chip)
+
+Chip — компонент для представления компактной информации с возможностью удаления.
+
+## Basic
+
+Базовые варианты chip: text only, with icon, removable.
+
+```html
+<Chip label="Chip" />
+<Chip label="Chip" icon="ti ti-check" />
+<Chip label="Chip" removable />
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Text Only
+
+Chip только с текстом.
+
+<Story
+  name="Text Only"
+  args={{
+    label: 'Chip Label',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## With Icon
+
+Chip с иконкой.
+
+<Story
+  name="With Icon"
+  args={{
+    label: 'Chip Label',
+    icon: 'ti ti-check',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## With Image
+
+Chip с изображением.
+
+```html
+<Chip label="John Doe" image="path/to/image.png" />
+```
+
+<Story
+  name="With Image"
+  args={{}}
+>
+  {TemplateImage.bind({})}
+</Story>
+
+## Removable
+
+Chip с возможностью удаления.
+
+<Story
+  name="Removable"
+  args={{
+    label: 'Chip Label',
+    removable: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+

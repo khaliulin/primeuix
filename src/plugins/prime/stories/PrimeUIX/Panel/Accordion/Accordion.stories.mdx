@@ -1,0 +1,79 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateMultiple } from './Accordion.template';
+
+<Meta title="Prime UIX/Panel/Accordion" />
+
+# Accordion
+
+[PrimeVue Accordion](https://primevue.org/accordion)
+
+Accordion — компонент для организации контента в сворачиваемые панели.
+
+## Basic
+
+Базовый вариант аккордеона с тремя панелями.
+
+```html
+<Accordion>
+  <AccordionPanel value="0">
+    <AccordionHeader>Header I</AccordionHeader>
+    <AccordionContent>
+      Content...
+    </AccordionContent>
+  </AccordionPanel>
+</Accordion>
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Multiple Mode
+
+Режим, позволяющий открывать несколько панелей одновременно.
+
+```html
+<Accordion multiple>
+  <AccordionPanel value="0">
+    <AccordionHeader>Header I</AccordionHeader>
+    <AccordionContent>
+      Content...
+    </AccordionContent>
+  </AccordionPanel>
+</Accordion>
+```
+
+<Story
+  name="Multiple"
+  args={{}}
+>
+  {TemplateMultiple.bind({})}
+</Story>
+
+## Active Panel
+
+Аккордеон с предварительно открытой панелью.
+
+```html
+<Accordion value="0">
+  <AccordionPanel value="0">
+    <AccordionHeader>Header I</AccordionHeader>
+    <AccordionContent>
+      Content...
+    </AccordionContent>
+  </AccordionPanel>
+</Accordion>
+```
+
+<Story
+  name="Active Panel"
+  args={{
+    value: '0'
+  }}
+>
+  {Template.bind({})}
+</Story>
+

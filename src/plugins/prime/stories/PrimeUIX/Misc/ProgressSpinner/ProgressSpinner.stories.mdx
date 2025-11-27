@@ -1,0 +1,68 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateCustom } from './ProgressSpinner.template';
+
+<Meta title="Prime UIX/Misc/ProgressSpinner" />
+
+# ProgressSpinner
+
+[PrimeVue ProgressSpinner](https://primevue.org/progressspinner)
+
+ProgressSpinner — компонент для отображения индикатора загрузки.
+
+## Basic
+
+Базовые размеры spinner: small, default, large.
+
+```html
+<ProgressSpinner />
+<ProgressSpinner :style="{ width: '30px', height: '30px' }" />
+<ProgressSpinner :style="{ width: '80px', height: '80px' }" />
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Sizes
+
+Различные размеры компонента.
+
+<Story
+  name="Sizes"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Custom
+
+Настраиваемые параметры: толщина линии, скорость анимации.
+
+```html
+<ProgressSpinner strokeWidth="8" />
+<ProgressSpinner animationDuration="0.5s" />
+```
+
+<Story
+  name="Custom"
+  args={{}}
+>
+  {TemplateCustom.bind({})}
+</Story>
+
+## Custom Stroke Width
+
+Настраиваемая толщина линии spinner.
+
+<Story
+  name="Custom Stroke"
+  args={{
+    strokeWidth: '8',
+  }}
+>
+  {Template.bind({})}
+</Story>
+

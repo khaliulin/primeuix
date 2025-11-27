@@ -1,0 +1,98 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateVertical } from './Carousel.template';
+
+<Meta title="Prime UIX/Media/Carousel" />
+
+# Carousel
+
+[PrimeVue Carousel](https://primevue.org/carousel)
+
+Carousel — компонент карусели для прокрутки контента.
+
+## Basic
+
+Базовая горизонтальная карусель с несколькими видимыми элементами.
+
+```html
+<Carousel :value="products" :numVisible="3" :numScroll="1">
+  <template #item="{ data }">
+    <div class="product-item">
+      <img :src="data.image" />
+      <h4>{{ data.name }}</h4>
+      <p>${{ data.price }}</p>
+    </div>
+  </template>
+</Carousel>
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Circular
+
+Карусель с циклической прокруткой.
+
+<Story
+  name="Circular"
+  args={{
+    circular: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Autoplay
+
+Карусель с автоматической прокруткой.
+
+<Story
+  name="Autoplay"
+  args={{
+    autoplayInterval: 3000,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Vertical
+
+Вертикальная карусель.
+
+```html
+<Carousel 
+  :value="products" 
+  :numVisible="1" 
+  :numScroll="1" 
+  orientation="vertical" 
+  verticalViewPortHeight="400px"
+>
+  <template #item="{ data }">
+    <!-- content -->
+  </template>
+</Carousel>
+```
+
+<Story
+  name="Vertical"
+  args={{}}
+>
+  {TemplateVertical.bind({})}
+</Story>
+
+## Without Indicators
+
+Карусель без индикаторов.
+
+<Story
+  name="No Indicators"
+  args={{
+    showIndicators: false,
+  }}
+>
+  {Template.bind({})}
+</Story>
+

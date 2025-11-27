@@ -1,0 +1,102 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateWithFooter, TemplatePositions } from './Dialog.template';
+
+<Meta title="Prime UIX/Overlay/Dialog" />
+
+# Dialog
+
+[PrimeVue Dialog](https://primevue.org/dialog)
+
+Dialog — компонент модального диалогового окна для отображения контента поверх страницы.
+
+## Basic
+
+Базовый диалог с заголовком и контентом.
+
+```html
+<Dialog v-model:visible="visible" header="Dialog Header">
+  <p>Dialog content goes here.</p>
+</Dialog>
+```
+
+<Story
+  name="Basic"
+  args={{
+    header: 'Dialog Header',
+    modal: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## With Footer
+
+Диалог с футером, содержащим кнопки действий.
+
+```html
+<Dialog v-model:visible="visible" header="Dialog Header">
+  <p>Dialog content.</p>
+  <template #footer>
+    <Button label="Cancel" />
+    <Button label="Save" />
+  </template>
+</Dialog>
+```
+
+<Story
+  name="With Footer"
+  args={{
+    header: 'Dialog Header',
+    modal: true,
+  }}
+>
+  {TemplateWithFooter.bind({})}
+</Story>
+
+## Positions
+
+Различные позиции диалога на экране.
+
+```html
+<Dialog v-model:visible="visible" position="top">
+  <p>Top positioned dialog</p>
+</Dialog>
+```
+
+<Story
+  name="Positions"
+  args={{
+    modal: true,
+  }}
+>
+  {TemplatePositions.bind({})}
+</Story>
+
+## Modal
+
+Модальный диалог с затемненным фоном.
+
+<Story
+  name="Modal"
+  args={{
+    header: 'Modal Dialog',
+    modal: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Non-Modal
+
+Немодальный диалог без затемнения фона.
+
+<Story
+  name="Non Modal"
+  args={{
+    header: 'Non-Modal Dialog',
+    modal: false,
+  }}
+>
+  {Template.bind({})}
+</Story>
+

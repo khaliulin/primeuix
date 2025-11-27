@@ -1,0 +1,96 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateFormats } from './DatePicker.template';
+
+<Meta title="Prime UIX/Form/DatePicker" />
+
+# DatePicker
+
+[PrimeVue DatePicker](https://primevue.org/datepicker)
+
+DatePicker — компонент для выбора даты и времени.
+
+## Basic
+
+Базовый вариант компонента с различными состояниями.
+
+```html
+<DatePicker v-model="date" />
+```
+
+<Story
+  name="Basic"
+  args={{
+    placeholder: 'Select date',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## States
+
+Различные состояния: default, disabled, invalid, with value.
+
+<Story
+  name="States"
+  args={{
+    placeholder: 'Select date',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Formats
+
+Различные форматы: date only, date & time, date range.
+
+```html
+<DatePicker v-model="date" />
+<DatePicker v-model="date" showTime />
+<DatePicker v-model="dateRange" selectionMode="range" />
+```
+
+<Story
+  name="Formats"
+  args={{
+    placeholder: 'Select date',
+  }}
+>
+  {TemplateFormats.bind({})}
+</Story>
+
+## Disabled
+
+Отключенное состояние.
+
+```html
+<DatePicker v-model="date" disabled />
+```
+
+<Story
+  name="Disabled"
+  args={{
+    placeholder: 'Select date',
+    disabled: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Invalid
+
+Состояние ошибки валидации.
+
+```html
+<DatePicker v-model="date" :invalid="true" />
+```
+
+<Story
+  name="Invalid"
+  args={{
+    placeholder: 'Select date',
+    invalid: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+

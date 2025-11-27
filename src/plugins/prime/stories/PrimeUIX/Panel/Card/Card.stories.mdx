@@ -1,0 +1,76 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateWithHeader } from './Card.template';
+
+<Meta title="Prime UIX/Panel/Card" />
+
+# Card
+
+[PrimeVue Card](https://primevue.org/card)
+
+Card — компонент для отображения контента в виде карточки.
+
+## Basic
+
+Базовые варианты карточек с разным содержимым.
+
+```html
+<Card>
+  <template #title>Card Title</template>
+  <template #content>
+    <p>Card content goes here.</p>
+  </template>
+</Card>
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Simple Card
+
+Простая карточка только с заголовком и контентом.
+
+<Story
+  name="Simple"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Advanced Card
+
+Карточка с заголовком, подзаголовком, контентом и футером.
+
+<Story
+  name="Advanced"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## With Header Image
+
+Карточка с изображением в шапке.
+
+```html
+<Card>
+  <template #header>
+    <img alt="Card Header" src="..." />
+  </template>
+  <template #title>Title</template>
+  <template #content>
+    <p>Content...</p>
+  </template>
+</Card>
+```
+
+<Story
+  name="With Header"
+  args={{}}
+>
+  {TemplateWithHeader.bind({})}
+</Story>
+

@@ -1,0 +1,88 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateSizes } from './Checkbox.template';
+
+<Meta title="Prime UIX/Form/Checkbox" />
+
+# Checkbox
+
+[PrimeVue Checkbox](https://primevue.org/checkbox)
+
+Checkbox — компонент для выбора одного или нескольких значений из набора опций.
+
+## Basic
+
+Базовый вариант компонента с различными состояниями.
+
+```html
+<Checkbox v-model="checked" :binary="true" />
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## States
+
+Различные состояния: unchecked, checked, disabled, checked disabled, invalid.
+
+<Story
+  name="States"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Sizes
+
+Различные размеры компонента: small, default, large.
+
+```html
+<Checkbox v-model="checked" size="small" />
+<Checkbox v-model="checked" />
+<Checkbox v-model="checked" size="large" />
+```
+
+<Story
+  name="Sizes"
+  args={{}}
+>
+  {TemplateSizes.bind({})}
+</Story>
+
+## Disabled
+
+Отключенное состояние.
+
+```html
+<Checkbox v-model="checked" disabled />
+```
+
+<Story
+  name="Disabled"
+  args={{
+    disabled: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Invalid
+
+Состояние ошибки валидации.
+
+```html
+<Checkbox v-model="checked" :invalid="true" />
+```
+
+<Story
+  name="Invalid"
+  args={{
+    invalid: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+

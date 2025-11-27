@@ -1,0 +1,105 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateWithContent, TemplateVertical } from './Divider.template';
+
+<Meta title="Prime UIX/Panel/Divider" />
+
+# Divider
+
+[PrimeVue Divider](https://primevue.org/divider)
+
+Divider — компонент для визуального разделения контента.
+
+## Basic
+
+Базовый горизонтальный разделитель.
+
+```html
+<Divider />
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## With Content
+
+Разделитель с текстовым содержимым и выравниванием.
+
+```html
+<Divider align="left">
+  <span>Left</span>
+</Divider>
+<Divider align="center">
+  <span>Center</span>
+</Divider>
+<Divider align="right">
+  <span>Right</span>
+</Divider>
+```
+
+<Story
+  name="With Content"
+  args={{}}
+>
+  {TemplateWithContent.bind({})}
+</Story>
+
+## Vertical
+
+Вертикальный разделитель для расположения между элементами.
+
+```html
+<div style="display: flex; align-items: center;">
+  <span>Item 1</span>
+  <Divider layout="vertical" />
+  <span>Item 2</span>
+</div>
+```
+
+<Story
+  name="Vertical"
+  args={{}}
+>
+  {TemplateVertical.bind({})}
+</Story>
+
+## Types
+
+Различные типы линий: solid (по умолчанию), dashed, dotted.
+
+```html
+<Divider type="solid" />
+<Divider type="dashed" />
+<Divider type="dotted" />
+```
+
+<Story
+  name="Solid"
+  args={{
+    type: 'solid',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+<Story
+  name="Dashed"
+  args={{
+    type: 'dashed',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+<Story
+  name="Dotted"
+  args={{
+    type: 'dotted',
+  }}
+>
+  {Template.bind({})}
+</Story>
+

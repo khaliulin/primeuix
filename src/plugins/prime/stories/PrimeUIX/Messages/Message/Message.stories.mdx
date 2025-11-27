@@ -1,0 +1,100 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateVariants, TemplateClosable } from './Message.template';
+
+<Meta title="Prime UIX/Messages/Message" />
+
+# Message
+
+[PrimeVue Message](https://primevue.org/message)
+
+Message — компонент для отображения inline сообщений с различными уровнями важности.
+
+## Basic
+
+Базовые сообщения с различными severity.
+
+```html
+<Message severity="success">Success Message</Message>
+<Message severity="info">Info Message</Message>
+<Message severity="warn">Warning Message</Message>
+<Message severity="error">Error Message</Message>
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Severity
+
+Различные типы сообщений: success, info, warn, error.
+
+<Story
+  name="Severity"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Variants
+
+Различные варианты отображения: filled (default), outlined, simple.
+
+```html
+<Message severity="success">Filled Message</Message>
+<Message severity="success" variant="outlined">Outlined Message</Message>
+<Message severity="success" variant="simple">Simple Message</Message>
+```
+
+<Story
+  name="Variants"
+  args={{}}
+>
+  {TemplateVariants.bind({})}
+</Story>
+
+## Closable
+
+Сообщения с возможностью закрытия.
+
+```html
+<Message severity="success" closable>
+  This message can be closed
+</Message>
+```
+
+<Story
+  name="Closable"
+  args={{}}
+>
+  {TemplateClosable.bind({})}
+</Story>
+
+## Success
+
+Сообщение об успехе.
+
+<Story
+  name="Success"
+  args={{
+    severity: 'success',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Error
+
+Сообщение об ошибке.
+
+<Story
+  name="Error"
+  args={{
+    severity: 'error',
+  }}
+>
+  {Template.bind({})}
+</Story>
+

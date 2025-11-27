@@ -1,0 +1,64 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateWithList } from './Popover.template';
+
+<Meta title="Prime UIX/Overlay/Popover" />
+
+# Popover
+
+[PrimeVue Popover](https://primevue.org/popover)
+
+Popover — компонент всплывающей панели, которая отображается относительно триггера.
+
+## Basic
+
+Базовый вариант popover с текстовым контентом.
+
+```html
+<Button label="Show" @click="toggle" />
+<Popover ref="op">
+  <div>
+    <p>Content goes here.</p>
+  </div>
+</Popover>
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## With List
+
+Popover с списком элементов меню.
+
+```html
+<Button label="Show Menu" @click="toggle" />
+<Popover ref="op">
+  <ul>
+    <li>Item 1</li>
+    <li>Item 2</li>
+    <li>Item 3</li>
+  </ul>
+</Popover>
+```
+
+<Story
+  name="With List"
+  args={{}}
+>
+  {TemplateWithList.bind({})}
+</Story>
+
+## Custom Content
+
+Popover с пользовательским контентом.
+
+<Story
+  name="Custom Content"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+

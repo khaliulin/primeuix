@@ -1,0 +1,90 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplatePositions } from './Drawer.template';
+
+<Meta title="Prime UIX/Overlay/Drawer" />
+
+# Drawer
+
+[PrimeVue Drawer](https://primevue.org/drawer)
+
+Drawer — компонент боковой панели, которая выдвигается с края экрана.
+
+## Basic
+
+Базовый вариант drawer с правой стороны.
+
+```html
+<Drawer v-model:visible="visible">
+  <template #header>
+    <h3>Header</h3>
+  </template>
+  <p>Content goes here.</p>
+</Drawer>
+```
+
+<Story
+  name="Basic"
+  args={{
+    position: 'right',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Positions
+
+Различные позиции drawer: left, right, top, bottom.
+
+```html
+<Drawer v-model:visible="visible" position="left">
+  <p>Left drawer</p>
+</Drawer>
+```
+
+<Story
+  name="Positions"
+  args={{}}
+>
+  {TemplatePositions.bind({})}
+</Story>
+
+## Left Position
+
+Drawer с левой стороны.
+
+<Story
+  name="Left"
+  args={{
+    position: 'left',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Right Position
+
+Drawer с правой стороны (по умолчанию).
+
+<Story
+  name="Right"
+  args={{
+    position: 'right',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Full Screen
+
+Drawer на весь экран.
+
+<Story
+  name="Full Screen"
+  args={{
+    position: 'right',
+    style: { width: '100vw' },
+  }}
+>
+  {Template.bind({})}
+</Story>
+

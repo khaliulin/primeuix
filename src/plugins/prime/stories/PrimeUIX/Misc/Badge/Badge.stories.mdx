@@ -1,0 +1,88 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateSizes, TemplateOverlay } from './Badge.template';
+
+<Meta title="Prime UIX/Misc/Badge" />
+
+# Badge
+
+[PrimeVue Badge](https://primevue.org/badge)
+
+Badge — компонент для отображения числовых индикаторов или статусных меток.
+
+## Basic
+
+Базовые варианты badge с различными severity.
+
+```html
+<Badge value="2" />
+<Badge value="8" severity="success" />
+<Badge value="4" severity="info" />
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Severity
+
+Различные цветовые схемы: primary, secondary, success, info, warn, danger.
+
+<Story
+  name="Severity"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Sizes
+
+Различные размеры: small, normal, large.
+
+```html
+<Badge value="2" size="small" />
+<Badge value="2" />
+<Badge value="2" size="large" />
+```
+
+<Story
+  name="Sizes"
+  args={{}}
+>
+  {TemplateSizes.bind({})}
+</Story>
+
+## Overlay
+
+Badge в качестве оверлея над другими элементами.
+
+```html
+<div style="position: relative">
+  <Button icon="ti ti-bell" />
+  <Badge value="2" severity="danger" />
+</div>
+```
+
+<Story
+  name="Overlay"
+  args={{}}
+>
+  {TemplateOverlay.bind({})}
+</Story>
+
+## Dot
+
+Badge в виде точки без значения.
+
+<Story
+  name="Dot"
+  args={{
+    value: null,
+    dot: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+

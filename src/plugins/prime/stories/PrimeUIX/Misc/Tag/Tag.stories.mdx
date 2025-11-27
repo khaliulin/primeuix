@@ -1,0 +1,70 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateWithIcon } from './Tag.template';
+
+<Meta title="Prime UIX/Misc/Tag" />
+
+# Tag
+
+[PrimeVue Tag](https://primevue.org/tag)
+
+Tag — компонент для категоризации и группировки контента.
+
+## Basic
+
+Базовые варианты tag с различными severity.
+
+```html
+<Tag value="Primary" />
+<Tag value="Success" severity="success" />
+<Tag value="Info" severity="info" />
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Severity
+
+Различные цветовые схемы: primary, secondary, success, info, warn, danger.
+
+<Story
+  name="Severity"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## With Icon
+
+Tag с иконками.
+
+```html
+<Tag value="Tag" icon="ti ti-check" />
+<Tag value="Tag" icon="ti ti-arrow-right" iconPos="right" />
+<Tag value="Tag" icon="ti ti-star" rounded />
+```
+
+<Story
+  name="With Icon"
+  args={{}}
+>
+  {TemplateWithIcon.bind({})}
+</Story>
+
+## Rounded
+
+Tag с округленными краями.
+
+<Story
+  name="Rounded"
+  args={{
+    value: 'Rounded Tag',
+    rounded: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+

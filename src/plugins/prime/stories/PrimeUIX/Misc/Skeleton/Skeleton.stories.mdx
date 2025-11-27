@@ -1,0 +1,85 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateCard } from './Skeleton.template';
+
+<Meta title="Prime UIX/Misc/Skeleton" />
+
+# Skeleton
+
+[PrimeVue Skeleton](https://primevue.org/skeleton)
+
+Skeleton — компонент placeholder для отображения загрузочного состояния контента.
+
+## Basic
+
+Базовые варианты skeleton: rectangle, circle, multiple lines.
+
+```html
+<Skeleton width="100%" height="4rem" />
+<Skeleton shape="circle" size="4rem" />
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Shapes
+
+Различные формы: rectangle (default), circle.
+
+<Story
+  name="Shapes"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Card Layout
+
+Пример skeleton для карточки с аватаром, изображением и текстом.
+
+```html
+<div class="card">
+  <Skeleton shape="circle" size="4rem" />
+  <Skeleton width="100%" height="150px" />
+  <Skeleton width="100%" height="1rem" />
+</div>
+```
+
+<Story
+  name="Card Layout"
+  args={{}}
+>
+  {TemplateCard.bind({})}
+</Story>
+
+## Rectangle
+
+Прямоугольный skeleton (по умолчанию).
+
+<Story
+  name="Rectangle"
+  args={{
+    width: '100%',
+    height: '4rem',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Circle
+
+Круглый skeleton.
+
+<Story
+  name="Circle"
+  args={{
+    shape: 'circle',
+    size: '4rem',
+  }}
+>
+  {Template.bind({})}
+</Story>
+

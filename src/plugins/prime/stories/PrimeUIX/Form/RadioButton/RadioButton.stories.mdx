@@ -1,0 +1,88 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateSizes } from './RadioButton.template';
+
+<Meta title="Prime UIX/Form/RadioButton" />
+
+# RadioButton
+
+[PrimeVue RadioButton](https://primevue.org/radiobutton)
+
+RadioButton — компонент для выбора одного значения из группы опций.
+
+## Basic
+
+Базовый вариант компонента с различными состояниями.
+
+```html
+<RadioButton v-model="selected" value="option1" />
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## States
+
+Различные состояния: selected, unselected, disabled, invalid.
+
+<Story
+  name="States"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Sizes
+
+Различные размеры компонента: small, default, large.
+
+```html
+<RadioButton v-model="selected" value="option" size="small" />
+<RadioButton v-model="selected" value="option" />
+<RadioButton v-model="selected" value="option" size="large" />
+```
+
+<Story
+  name="Sizes"
+  args={{}}
+>
+  {TemplateSizes.bind({})}
+</Story>
+
+## Disabled
+
+Отключенное состояние.
+
+```html
+<RadioButton v-model="selected" value="option" disabled />
+```
+
+<Story
+  name="Disabled"
+  args={{
+    disabled: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Invalid
+
+Состояние ошибки валидации.
+
+```html
+<RadioButton v-model="selected" value="option" :invalid="true" />
+```
+
+<Story
+  name="Invalid"
+  args={{
+    invalid: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+

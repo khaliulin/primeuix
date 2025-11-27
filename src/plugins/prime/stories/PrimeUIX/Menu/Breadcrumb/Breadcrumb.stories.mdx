@@ -1,0 +1,68 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateLong } from './Breadcrumb.template';
+
+<Meta title="Prime UIX/Menu/Breadcrumb" />
+
+# Breadcrumb
+
+[PrimeVue Breadcrumb](https://primevue.org/breadcrumb)
+
+Breadcrumb — компонент навигационной цепочки для отображения иерархии страниц.
+
+## Basic
+
+Базовый breadcrumb с домашней иконкой и несколькими уровнями.
+
+```html
+<Breadcrumb :home="home" :model="items" />
+
+<script setup>
+const home = { icon: 'ti ti-home', url: '#' };
+const items = [
+  { label: 'Category', url: '#' },
+  { label: 'Subcategory', url: '#' },
+  { label: 'Item' },
+];
+</script>
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Simple
+
+Простой breadcrumb с тремя уровнями.
+
+<Story
+  name="Simple"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Long Path
+
+Breadcrumb с длинной цепочкой навигации.
+
+<Story
+  name="Long Path"
+  args={{}}
+>
+  {TemplateLong.bind({})}
+</Story>
+
+## With Home Icon
+
+Breadcrumb с иконкой домашней страницы.
+
+<Story
+  name="With Home"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+

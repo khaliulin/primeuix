@@ -1,0 +1,83 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateWithIcons } from './Tabs.template';
+
+<Meta title="Prime UIX/Menu/Tabs" />
+
+# Tabs
+
+[PrimeVue Tabs](https://primevue.org/tabs)
+
+Tabs — компонент вкладок для организации контента в разделы.
+
+## Basic
+
+Базовые вкладки с несколькими панелями.
+
+```html
+<Tabs value="0">
+  <TabList>
+    <Tab value="0">Tab 1</Tab>
+    <Tab value="1">Tab 2</Tab>
+    <Tab value="2">Tab 3</Tab>
+  </TabList>
+  <TabPanels>
+    <TabPanel value="0">
+      <p>Content 1</p>
+    </TabPanel>
+    <TabPanel value="1">
+      <p>Content 2</p>
+    </TabPanel>
+    <TabPanel value="2">
+      <p>Content 3</p>
+    </TabPanel>
+  </TabPanels>
+</Tabs>
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## With Icons
+
+Вкладки с иконками.
+
+```html
+<Tabs value="0">
+  <TabList>
+    <Tab value="0">
+      <i class="ti ti-home"></i>
+      Home
+    </Tab>
+    <Tab value="1">
+      <i class="ti ti-user"></i>
+      Profile
+    </Tab>
+  </TabList>
+  <TabPanels>
+    <!-- panels -->
+  </TabPanels>
+</Tabs>
+```
+
+<Story
+  name="With Icons"
+  args={{}}
+>
+  {TemplateWithIcons.bind({})}
+</Story>
+
+## Text Only
+
+Вкладки только с текстом.
+
+<Story
+  name="Text Only"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+

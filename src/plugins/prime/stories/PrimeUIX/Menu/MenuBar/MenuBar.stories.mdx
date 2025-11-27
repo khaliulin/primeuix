@@ -1,0 +1,69 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template } from './MenuBar.template';
+
+<Meta title="Prime UIX/Menu/MenuBar" />
+
+# MenuBar
+
+[PrimeVue Menubar](https://primevue.org/menubar)
+
+Menubar — компонент горизонтального меню с подменю.
+
+## Basic
+
+Базовое меню с несколькими пунктами и подменю.
+
+```html
+<Menubar :model="items" />
+
+<script setup>
+const items = [
+  {
+    label: 'File',
+    icon: 'ti ti-file',
+    items: [
+      { label: 'New', icon: 'ti ti-plus' },
+      { label: 'Open', icon: 'ti ti-folder-open' },
+    ],
+  },
+  {
+    label: 'Edit',
+    icon: 'ti ti-edit',
+    items: [
+      { label: 'Undo', icon: 'ti ti-arrow-back' },
+      { label: 'Redo', icon: 'ti ti-arrow-forward' },
+    ],
+  },
+];
+</script>
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## With Icons
+
+Меню с иконками для пунктов.
+
+<Story
+  name="With Icons"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## With Submenu
+
+Меню с подменю разных уровней.
+
+<Story
+  name="With Submenu"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+

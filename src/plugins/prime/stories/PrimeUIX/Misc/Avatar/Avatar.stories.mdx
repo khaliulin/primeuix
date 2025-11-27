@@ -1,0 +1,104 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateSizes, TemplateGroup } from './Avatar.template';
+
+<Meta title="Prime UIX/Misc/Avatar" />
+
+# Avatar
+
+[PrimeVue Avatar](https://primevue.org/avatar)
+
+Avatar — компонент для отображения изображений, иконок или инициалов пользователя.
+
+## Basic
+
+Базовые варианты аватара: label, icon, image, circle.
+
+```html
+<Avatar label="JS" />
+<Avatar icon="ti ti-user" />
+<Avatar image="path/to/image.png" />
+<Avatar label="JS" shape="circle" />
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Label
+
+Аватар с текстом (инициалами).
+
+<Story
+  name="Label"
+  args={{
+    label: 'JS',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Icon
+
+Аватар с иконкой.
+
+<Story
+  name="Icon"
+  args={{
+    icon: 'ti ti-user',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Image
+
+Аватар с изображением.
+
+<Story
+  name="Image"
+  args={{
+    image: 'https://primefaces.org/cdn/primevue/images/avatar/amyelsner.png',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Sizes
+
+Различные размеры: normal, large, xlarge, custom.
+
+```html
+<Avatar label="JS" />
+<Avatar label="JS" size="large" />
+<Avatar label="JS" size="xlarge" />
+```
+
+<Story
+  name="Sizes"
+  args={{}}
+>
+  {TemplateSizes.bind({})}
+</Story>
+
+## Avatar Group
+
+Группа аватаров.
+
+```html
+<AvatarGroup>
+  <Avatar image="..." />
+  <Avatar image="..." />
+  <Avatar label="+2" />
+</AvatarGroup>
+```
+
+<Story
+  name="Group"
+  args={{}}
+>
+  {TemplateGroup.bind({})}
+</Story>
+

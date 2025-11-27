@@ -1,0 +1,69 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateInvalid } from './ToggleSwitch.template';
+
+<Meta title="Prime UIX/Form/ToggleSwitch" />
+
+# ToggleSwitch
+
+[PrimeVue ToggleSwitch](https://primevue.org/toggleswitch)
+
+ToggleSwitch — компонент переключателя для включения/выключения опций.
+
+## Basic
+
+Базовый вариант компонента с различными состояниями.
+
+```html
+<ToggleSwitch v-model="checked" />
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## States
+
+Различные состояния: off, on, disabled off, disabled on.
+
+<Story
+  name="States"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Disabled
+
+Отключенное состояние.
+
+```html
+<ToggleSwitch v-model="checked" disabled />
+```
+
+<Story
+  name="Disabled"
+  args={{
+    disabled: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Invalid
+
+Состояние ошибки валидации.
+
+```html
+<ToggleSwitch v-model="checked" :invalid="true" />
+```
+
+<Story
+  name="Invalid"
+  args={{}}
+>
+  {TemplateInvalid.bind({})}
+</Story>
+

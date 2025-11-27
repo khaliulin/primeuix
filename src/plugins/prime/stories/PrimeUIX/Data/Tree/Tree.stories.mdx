@@ -1,0 +1,83 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateSelectable } from './Tree.template';
+
+<Meta title="Prime UIX/Data/Tree" />
+
+# Tree
+
+[PrimeVue Tree](https://primevue.org/tree)
+
+Tree — компонент для отображения иерархических данных в виде дерева.
+
+## Basic
+
+Базовое дерево с вложенными узлами.
+
+```html
+<Tree :value="nodes" />
+
+<script setup>
+const nodes = [
+  {
+    key: '0',
+    label: 'Documents',
+    icon: 'ti ti-folder',
+    children: [
+      { key: '0-0', label: 'Work', icon: 'ti ti-folder' },
+      { key: '0-1', label: 'Home', icon: 'ti ti-folder' },
+    ],
+  },
+];
+</script>
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## With Icons
+
+Дерево с иконками для узлов.
+
+<Story
+  name="With Icons"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Selectable
+
+Дерево с возможностью выбора узлов.
+
+```html
+<Tree 
+  :value="nodes" 
+  v-model:selectionKeys="selectedKey" 
+  selectionMode="single"
+/>
+```
+
+<Story
+  name="Selectable"
+  args={{}}
+>
+  {TemplateSelectable.bind({})}
+</Story>
+
+## Checkbox Selection
+
+Дерево с чекбоксами для множественного выбора.
+
+<Story
+  name="Checkbox"
+  args={{
+    selectionMode: 'checkbox',
+  }}
+>
+  {TemplateSelectable.bind({})}
+</Story>
+

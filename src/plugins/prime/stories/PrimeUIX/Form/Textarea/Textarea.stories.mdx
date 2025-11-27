@@ -1,0 +1,93 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateAutoResize } from './Textarea.template';
+
+<Meta title="Prime UIX/Form/Textarea" />
+
+# Textarea
+
+[PrimeVue Textarea](https://primevue.org/textarea)
+
+Textarea — компонент многострочного текстового ввода.
+
+## Basic
+
+Базовый вариант компонента с различными состояниями.
+
+```html
+<Textarea v-model="value" />
+```
+
+<Story
+  name="Basic"
+  args={{
+    placeholder: 'Enter your message...',
+    rows: 5,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## States
+
+Различные состояния: default, disabled, readonly, invalid.
+
+<Story
+  name="States"
+  args={{
+    placeholder: 'Enter your message...',
+    rows: 5,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Auto Resize
+
+Автоматическое изменение высоты по содержимому.
+
+```html
+<Textarea v-model="value" autoResize />
+```
+
+<Story
+  name="Auto Resize"
+  args={{
+    placeholder: 'Enter your message...',
+  }}
+>
+  {TemplateAutoResize.bind({})}
+</Story>
+
+## Sizes
+
+Различные размеры компонента: small, default, large.
+
+<Story
+  name="Sizes"
+  args={{
+    placeholder: 'Enter your message...',
+    rows: 5,
+  }}
+>
+  {TemplateAutoResize.bind({})}
+</Story>
+
+## Invalid
+
+Состояние ошибки валидации.
+
+```html
+<Textarea v-model="value" :invalid="true" />
+```
+
+<Story
+  name="Invalid"
+  args={{
+    placeholder: 'Enter your message...',
+    rows: 5,
+    invalid: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+

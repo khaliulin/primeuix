@@ -1,0 +1,111 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateCheckmark } from './Select.template';
+
+<Meta title="Prime UIX/Form/Select" />
+
+# Select
+
+[PrimeVue Select](https://primevue.org/select)
+
+Select (Dropdown) — компонент выбора одного значения из списка опций.
+
+## Basic
+
+Базовый вариант компонента с различными состояниями и размерами.
+
+```html
+<Select 
+  v-model="value" 
+  :options="options" 
+  optionLabel="label"
+  optionValue="value"
+/>
+```
+
+<Story
+  name="Basic"
+  args={{
+    placeholder: 'Select an option',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Disabled State
+
+Отключенное состояние компонента.
+
+```html
+<Select 
+  v-model="value" 
+  :options="options" 
+  disabled
+/>
+```
+
+<Story
+  name="Disabled"
+  args={{
+    placeholder: 'Select an option',
+    disabled: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Invalid State
+
+Состояние ошибки валидации.
+
+```html
+<Select 
+  v-model="value" 
+  :options="options"
+  :invalid="true"
+/>
+```
+
+<Story
+  name="Invalid"
+  args={{
+    placeholder: 'Select an option',
+    invalid: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## With Checkmark
+
+Вариант с отображением галочки у выбранного элемента.
+
+```html
+<Select 
+  v-model="value" 
+  :options="options"
+  checkmark
+/>
+```
+
+<Story
+  name="Checkmark"
+  args={{
+    placeholder: 'Select an option',
+  }}
+>
+  {TemplateCheckmark.bind({})}
+</Story>
+
+## Sizes
+
+Различные размеры компонента: small, default, large.
+
+<Story
+  name="Sizes"
+  args={{
+    placeholder: 'Select an option',
+  }}
+>
+  {Template.bind({})}
+</Story>
+

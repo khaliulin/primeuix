@@ -1,0 +1,95 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplatePositions } from './Toast.template';
+
+<Meta title="Prime UIX/Messages/Toast" />
+
+# Toast
+
+[PrimeVue Toast](https://primevue.org/toast)
+
+Toast — компонент для отображения всплывающих уведомлений.
+
+## Basic
+
+Базовые варианты toast с различными severity.
+
+```html
+<Toast />
+<Button @click="showSuccess">Show Success</Button>
+
+<script setup>
+import { useToast } from 'primevue/usetoast';
+
+const toast = useToast();
+
+const showSuccess = () => {
+  toast.add({ 
+    severity: 'success', 
+    summary: 'Success', 
+    detail: 'Message sent', 
+    life: 3000 
+  });
+};
+</script>
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Severity
+
+Различные типы сообщений: success, info, warn, error.
+
+<Story
+  name="Severity"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Positions
+
+Различные позиции toast на экране.
+
+```html
+<Toast position="top-left" />
+<Toast position="top-center" />
+<Toast position="top-right" />
+<Toast position="bottom-left" />
+<Toast position="bottom-center" />
+<Toast position="bottom-right" />
+```
+
+<Story
+  name="Positions"
+  args={{}}
+>
+  {TemplatePositions.bind({})}
+</Story>
+
+## Success
+
+Уведомление об успешном действии.
+
+<Story
+  name="Success"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Error
+
+Уведомление об ошибке.
+
+<Story
+  name="Error"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+

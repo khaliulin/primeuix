@@ -1,0 +1,95 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateMultiple } from './SelectButton.template';
+
+<Meta title="Prime UIX/Button/SelectButton" />
+
+# SelectButton
+
+[PrimeVue SelectButton](https://primevue.org/selectbutton)
+
+SelectButton — компонент для выбора одного или нескольких значений в виде группы кнопок.
+
+## Basic
+
+Базовый вариант компонента для выбора одного значения.
+
+```html
+<SelectButton 
+  v-model="value" 
+  :options="options" 
+  optionLabel="label"
+  optionValue="value"
+/>
+```
+
+<Story
+  name="Basic"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## States
+
+Различные состояния: default, disabled, invalid.
+
+<Story
+  name="States"
+  args={{}}
+>
+  {Template.bind({})}
+</Story>
+
+## Multiple Selection
+
+Режим множественного выбора.
+
+```html
+<SelectButton 
+  v-model="value" 
+  :options="options" 
+  multiple
+/>
+```
+
+<Story
+  name="Multiple"
+  args={{}}
+>
+  {TemplateMultiple.bind({})}
+</Story>
+
+## Disabled
+
+Отключенное состояние.
+
+```html
+<SelectButton v-model="value" :options="options" disabled />
+```
+
+<Story
+  name="Disabled"
+  args={{
+    disabled: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Invalid
+
+Состояние ошибки валидации.
+
+```html
+<SelectButton v-model="value" :options="options" :invalid="true" />
+```
+
+<Story
+  name="Invalid"
+  args={{
+    invalid: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+

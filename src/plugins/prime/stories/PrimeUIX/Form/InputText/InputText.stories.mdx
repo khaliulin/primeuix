@@ -1,0 +1,96 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Template, TemplateSizes } from './InputText.template';
+
+<Meta title="Prime UIX/Form/InputText" />
+
+# InputText
+
+[PrimeVue InputText](https://primevue.org/inputtext)
+
+InputText — базовый компонент текстового ввода.
+
+## Basic
+
+Базовый вариант компонента с различными состояниями.
+
+```html
+<InputText v-model="value" />
+```
+
+<Story
+  name="Basic"
+  args={{
+    placeholder: 'Enter text...',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## States
+
+Различные состояния компонента: default, disabled, readonly, invalid.
+
+<Story
+  name="States"
+  args={{
+    placeholder: 'Enter text...',
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Sizes
+
+Различные размеры компонента: small, default, large.
+
+```html
+<InputText v-model="value" size="small" />
+<InputText v-model="value" />
+<InputText v-model="value" size="large" />
+```
+
+<Story
+  name="Sizes"
+  args={{
+    placeholder: 'Enter text...',
+  }}
+>
+  {TemplateSizes.bind({})}
+</Story>
+
+## Disabled
+
+Отключенное состояние.
+
+```html
+<InputText v-model="value" disabled />
+```
+
+<Story
+  name="Disabled"
+  args={{
+    placeholder: 'Enter text...',
+    disabled: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
+## Invalid
+
+Состояние ошибки валидации.
+
+```html
+<InputText v-model="value" :invalid="true" />
+```
+
+<Story
+  name="Invalid"
+  args={{
+    placeholder: 'Enter text...',
+    invalid: true,
+  }}
+>
+  {Template.bind({})}
+</Story>
+
